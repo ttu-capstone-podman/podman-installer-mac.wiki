@@ -2,7 +2,7 @@
 
 ## What we did well
 
-* Jacob - 
+* Jacob - Communication was great.
 * Dustin - Everyone did well jumping on their own issues and forging ahead even though we had the issue of not having Macs yet. Communication was good.
 * Jonah - Communication was good.
 * Aaron - Communication was better this sprint. Everyone was helpful
@@ -12,7 +12,7 @@
 
 ## What we could have done better
 
-* Jacob - 
+* Jacob - I need to split time more between the project and school.
 * Dustin - Jumping in to help people earlier when they needed it.
 * Jonah - Can't think of anything that isn't external to the team
 * Aaron - Could have piled on sooner. Exams and other stuff got in the way
